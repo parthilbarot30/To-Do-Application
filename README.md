@@ -67,5 +67,3 @@ todo-app/
 - **Toast notifications** — User-friendly feedback for every success and error state.
 - **Responsive design** — Fluid layout that works on desktop, tablet, and mobile.
 - **Skeleton loading** — Placeholder UI while tasks are being fetched.
-
-MIT
