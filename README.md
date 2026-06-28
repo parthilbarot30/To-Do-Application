@@ -15,7 +15,7 @@ A lightweight, full-stack task management app built with the MERN stack. Feature
 | Routing | React Router v6 |
 
 ## Project Structure
-
+```
 todo-app/
 ├── backend/
 │   ├── controllers/
@@ -56,7 +56,7 @@ todo-app/
     ├── index.html
     ├── package.json
     └── vite.config.js
-
+```
 ## Features
 
 - **JWT Authentication** — Secure register/login with tokens stored in localStorage. Tokens are verified on every protected request.
